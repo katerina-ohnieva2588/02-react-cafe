@@ -1,17 +1,17 @@
 import type { Votes } from "../../types/votes";
 import css from "./VoteStats.module.css";
 
-type Props = {
+interface VoteStatsProps {
   votes: Votes;
   totalVotes: number;
   positiveRate: number;
-};
+}
 
 export default function VoteStats({
   votes,
   totalVotes,
   positiveRate,
-}: Props) {
+}: VoteStatsProps) {
   return (
     <div className={css.container}>
       <p className={css.stat}>
